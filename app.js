@@ -1,5 +1,5 @@
 // YAHAN APNA GOOGLE APPS SCRIPT WEB APP URL PASTE KAREIN
-const SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbz2X_c0lnWU94jFSmgnRctKcHJbbtGTfkW-cTw3dXZd-9hZtv6rix_EnfqFS6KA52xv/exec";
+const SHEET_WEBHOOK_URL = "paste ur own";
 
 const DURATION = 60 * 60;
 const STORAGE_KEY = "linux_ctf_arena_v1";
