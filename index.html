@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Linux CTF Arena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-icon">⌘</span>
+    <div><b>LINUX CTF ARENA</b><small>Bandit-inspired command-line challenge</small></div>
+  </div>
+  <div class="top-actions">
+    <span id="playerBadge" class="player-badge">Player: Guest</span>
+    <span class="live-dot"></span><span>TRAINING ENVIRONMENT</span>
+    <button id="restart" class="restart">↻ Restart</button>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="sidebar">
+    <div class="side-heading">CHALLENGE PROGRESS <span id="progressText">1 / 15</span></div>
+    <div class="progress-track"><div id="progressBar"></div></div>
+    <div id="levels" class="levels"></div>
+    <div class="side-note"><span>◈</span><div><b>30 flags available</b><small>Find both flags to unlock each next level.</small></div></div>
+  </aside>
+
+  <section class="main">
+    <div class="hero">
+      <div>
+        <div class="eyebrow">CURRENT MISSION <span id="difficulty" class="difficulty">EASY</span></div>
+        <h1 id="levelTitle">The First Steps</h1>
+        <p id="goal">Locate the two flag files in the home directory.</p>
+      </div>
+      <div class="timer-card"><small>TIME REMAINING</small><strong id="timer">60:00</strong><span>One-hour challenge</span></div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><span class="stat-icon">⚑</span><div><b id="flagCount">0 / 2</b><small>Flags captured</small></div></div>
+      <div class="stat"><span class="stat-icon">✦</span><div><b id="score">0</b><small>Score points</small></div></div>
+      <div class="stat"><span class="stat-icon">⌁</span><div><b>15</b><small>Total levels</small></div></div>
+    </div>
+
+    <div class="terminal-card">
+      <div class="terminal-head">
+        <div class="traffic"><i></i><i></i><i></i></div>
+        <span>ctf@arena: ~ — bash (simulated)</span>
+        <button id="clear">Clear</button>
+      </div>
+      <div id="terminal" class="terminal">
+        <div class="welcome">Welcome to <b>Linux CTF Arena</b>.<br>Type <code>help</code> to see available commands.<br>Find the flags, submit them below, and complete all 15 levels before time runs out.</div>
+      </div>
+      <form id="commandForm" class="command-line">
+        <span class="prompt">ctf@arena:<span id="cwd">~</span>$</span>
+        <input id="command" autocomplete="off" spellcheck="false" placeholder="Enter a Linux command..." autofocus>
+        <button type="submit">RUN ↵</button>
+      </form>
+    </div>
+
+    <div class="bottom-grid">
+      <div class="panel">
+        <div class="panel-title">⚑ SUBMIT FLAG</div>
+        <p>When you discover a flag, paste it here to verify it.</p>
+        <form id="flagForm" class="flag-form">
+          <input id="flagInput" placeholder="FLAG{...}" autocomplete="off">
+          <button type="submit">Submit flag</button>
+        </form>
+        <div id="flagMessage" class="message"></div>
+      </div>
+      <div class="panel hint-panel">
+        <div class="panel-title">☷ MISSION INTEL <button id="hintBtn">Reveal hint</button></div>
+        <p id="hintText">Hints are available if you get stuck. Use them wisely.</p>
+        <div class="tip">Tip: Linux commands are case-sensitive. Paths can be absolute or relative.</div>
+      </div>
+    </div>
+    <footer>Authorized educational simulation • Commands run in an isolated virtual filesystem</footer>
+  </section>
+</main>
+<script src="./app.js"></script>
+</body>
+</html>
