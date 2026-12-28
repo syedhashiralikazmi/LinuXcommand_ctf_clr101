@@ -1,5 +1,4 @@
-// YAHAN APNA GOOGLE APPS SCRIPT WEB APP URL PASTE KAREIN
-const SHEET_WEBHOOK_URL = "paste ur own";
+const SHEET_WEBHOOK_URL = "PASTE_GOOGLE_SHEET_URL";
 
 const DURATION = 60 * 60;
 const STORAGE_KEY = "linux_ctf_arena_v1";
